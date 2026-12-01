@@ -1,0 +1,37 @@
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #070313;
+  min-height: 100vh;
+}
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Trebuchet MS", Verdana, sans-serif;
+}
+
+.stage {
+  text-align: center;
+  padding: 16px;
+}
+
+canvas {
+  display: block;
+  width: min(96vw, 960px);
+  height: auto;
+  border: 2px solid #3b1d6e;
+  border-radius: 10px;
+  box-shadow: 0 0 48px rgba(120, 90, 255, 0.35);
+  background: #0b0620;
+  cursor: crosshair;
+}
+
+.hint {
+  color: #a99fd6;
+  font-size: 13px;
+  margin: 12px 0 0;
+}
